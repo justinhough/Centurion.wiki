@@ -9,7 +9,6 @@ Developed along the same lines as the [960 grid built by Nathan Smith](http://96
 ### Basic Structure
 Utilizing the grid requires a container wrapper followed by the grid sizes that you want to use. If using the default 'grid-12' your grids should equal 12, so a 'grid-4' and 'grid-8' equal 12.
 
-'''html
     <div class="container">
         <div class="grid-4">
             …
@@ -18,4 +17,3 @@ Utilizing the grid requires a container wrapper followed by the grid sizes that 
             … 
         </div>
     </div>
-'''
