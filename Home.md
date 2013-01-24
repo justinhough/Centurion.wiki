@@ -15,8 +15,6 @@ The grid adjusts to the screen proportions that are given by the browser, and th
 * Navigation for Desktop and Mobile
 * HTML 5 framework with backwards compatibility to IE6
 
-And more...
-
 ###Licensed under GPL.
 
 GPL license: http://www.gnu.org/licenses/gpl.html
