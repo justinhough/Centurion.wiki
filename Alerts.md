@@ -1,4 +1,4 @@
-**This feature will be support in v3.1**
+**This feature will be supported in v3.1**
 
 Alert boxes are essential to disseminating information to a user. Only the basic functionality for an alert box is available, since a server usually displays the alert.
 
