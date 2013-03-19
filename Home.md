@@ -16,7 +16,7 @@ Centurion is a HTML5 / CSS 3 based framework for rapid prototyping. It comes out
 **Note:** Feature list is based on v3.1. As features exist in the current framework documentation will be provided for use. 
 
 * [The Grid](https://github.com/jhough10/Centurion/wiki/Grid)
-* Alerts
+* [Alerts](https://github.com/jhough10/Centurion/wiki/Alerts)
 * Blockquotes
 * [Buttons](https://github.com/jhough10/Centurion/wiki/Buttons)
 * Captions
@@ -25,17 +25,24 @@ Centurion is a HTML5 / CSS 3 based framework for rapid prototyping. It comes out
 * Font-face
 * Lists
 * Images (adaptive and sprites)
-* Navigation
-* Pagination
+* [Navigation](https://github.com/jhough10/Centurion/wiki/Navigation)
+* [Pagination](https://github.com/jhough10/Centurion/wiki/Pagniation)
 * Print Styles
-* Tabs
+* [Tabs](https://github.com/jhough10/Centurion/wiki/Tabs)
 * [Tables](https://github.com/jhough10/Centurion/wiki/Tables)
-* Tooltips
+* [Tooltips](https://github.com/jhough10/Centurion/wiki/Tooltips)
 * Typography
+
+## Special Thanks
+I want to take the time to thank a few people for their contributions to this framework
+
+* [Aristeides Stathopoulos](https://github.com/aristath) - for his work on the open source [Elusive Icons](https://github.com/aristath/elusive-iconfont), which made Centurion prettier.
+* [Josh Northcott](http://www.joshnorthcott.com) - for his tireless effort in spreading the word about responsive design and Centurion.
+* [Corey Hadden](https://github.com/craql) - for his assistance in making jQuery play nice and for sheer inspiration.
 
 
 ## Author Note
-Every feature of this framework is tested using a machine that resembles a computer and was built by a man looking strangely like a developer, but not entirely the case. 
+Every feature of this framework is tested using a machine that resembles a computer (I work on a Mac) and was built by a man looking strangely like a developer, but those two options are not always true. 
 
 ## Licensing
 Licensed under [GPL](http://www.gnu.org/licenses/gpl.html) and [MIT](http://www.opensource.org/licenses/mit-license.php).
