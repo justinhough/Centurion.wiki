@@ -1,7 +1,10 @@
 **This feature will be supported in v3.1**
 
-Need to highlight a feature or show more information about a link, then bring in the tooltips.
+Tooltips are great for displaying information to a user that might be necessary to complete an action. Centurion features two types of tooltips: clickable and hoverable.
 
-```
-<a rel="tooltip" class="tipClick" title="Tooltip text"> ... </a>
+The functionality changes simply by adding the class ```tipHover```.
+
+```html
+<a class="tooltip" data-title="tooltip text goes here">...</a>
+<a class="tooltip tipHover" data-title="tooltip text goes here">...</a>
 ```
