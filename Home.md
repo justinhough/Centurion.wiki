@@ -6,33 +6,33 @@ Centurion is built on CSS3 and HTML5 semantics to allow you to start capitalizin
 Current version of Centurion is 3.3
 
 ## List of Features
-* The Grid
-* Alerts
-* Blockquotes
-* Breadcrumbs
-* Buttons
-* Captions
-* Colors
-* Dropdowns
-* Frame boxes
-* Font
-* Labels
-* Lists
-* Images (adaptive and sprites)
-* Navigation
-* Pagination
-* Panels
-* Print Styles
-* Tables
-* Tabs
-* Tooltips
-* Typography
-* Custom Sass Mixins
-* IE 7 Support
-* RTL Language Support
+* [The Grid](https://github.com/jhough10/Centurion/wiki/Grid)
+* [Alerts](https://github.com/jhough10/Centurion/wiki/Alerts)
+* [Blockquotes](https://github.com/jhough10/Centurion/wiki/Blockquotes)
+* [Breadcrumbs](https://github.com/jhough10/Centurion/wiki/Breadcrumbs)
+* [Buttons](https://github.com/jhough10/Centurion/wiki/Buttons)
+* [Captions](https://github.com/jhough10/Centurion/wiki/Captions)
+* [Colors](https://github.com/jhough10/Centurion/wiki/Colors)
+* [Dropdowns](https://github.com/jhough10/Centurion/wiki/Dropdowns)
+* [Frame boxes](https://github.com/jhough10/Centurion/wiki/Frame-boxes)
+* [Labels](https://github.com/jhough10/Centurion/wiki/Labels)
+* [Lists](https://github.com/jhough10/Centurion/wiki/Lists)
+* [Icon Font](https://github.com/jhough10/Centurion/wiki/Elusive-Icon-Font) - Elusive Icon Font
+* [Images](https://github.com/jhough10/Centurion/wiki/Images) (adaptive and sprites)
+* [Navigation](https://github.com/jhough10/Centurion/wiki/Navigation)
+* [Pagination](https://github.com/jhough10/Centurion/wiki/Pagination)
+* [Panels](https://github.com/jhough10/Centurion/wiki/Panels)
+* [Print Styles](https://github.com/jhough10/Centurion/wiki/Print-Styles)
+* [Tables](https://github.com/jhough10/Centurion/wiki/Tables)
+* [Tabs](https://github.com/jhough10/Centurion/wiki/Tabs)
+* [Tooltips](https://github.com/jhough10/Centurion/wiki/Tooltips)
+* [Typography](https://github.com/jhough10/Centurion/wiki/Typography)
+* [Sass Mixins](https://github.com/jhough10/Centurion/wiki/Sass-Mixins)
+* [IE 7 Support](https://github.com/jhough10/Centurion/wiki/IE-7-Support)
+* [RTL Language Support](https://github.com/jhough10/Centurion/wiki/RTL-Language-Support)
 
 
-<a name="author-note"></a>
+
 ## Author Note
 
 Every feature of this framework is tested using a machine that resembles a computer (I work on a Mac) and was built by a man looking strangely like a developer, but those two options are not always true.
