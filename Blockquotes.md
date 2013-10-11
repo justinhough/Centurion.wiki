@@ -1,1 +1,1 @@
-Feature currently exists only in v3.1
+Documentation coming soon.
